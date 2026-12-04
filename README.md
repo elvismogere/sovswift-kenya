@@ -1,6 +1,6 @@
-# SovSwift – DCP Foreign Policy Vision for Kenya
+# SovSwift – Foreign Policy Vision for Kenya
 
-**SovSwift** (Sovereignty + Swift) is a comprehensive framework developed by the **Democracy for the Citizens Party (DCP)** to reimagine Kenya's foreign policy for the 4th Industrial Revolution. This project champions citizen-centric diplomacy, digital sovereignty, economic justice, cyber resilience, and global leadership – grounded in Kenya's Constitution and the party's motto: **"JUSTICE, UNITY AND PROGRESS"**.
+**SovSwift** (Sovereignty + Swift) is a comprehensive framework developed to reimagine Kenya's foreign policy for the 4th Industrial Revolution. This project champions citizen-centric diplomacy, digital sovereignty, economic justice, cyber resilience, and global leadership – grounded in Kenya's Constitution.
 
 ## Live Demo
 
